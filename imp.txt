@@ -1,0 +1,110 @@
+DOM manipulation
+Learn how JavaScript controls HTML elements.
+
+Events
+Learn clicks, keyboard input, mouse movement and form submissions.
+
+JSON and Fetch API
+Learn how JavaScript communicates with servers and APIs.
+
+Asynchronous JavaScript
+Learn callbacks, promises and async/await.
+
+
+
+
+JavaScript fundamentals
+You're learning this
+- Variables and data types
+- Conditions
+- Loops
+- Functions
+- Arrays
+- Objects
+- Array methods
+
+
+
+JavaScript intermediate
+- Scope and closures
+- Arrow functions
+- Destructuring
+- Classes and OOP [I learned abpout Classes and objects but other features arena
+remaining]
+- Modules (import / export)
+- Error handling [practice some more examples or drills]
+
+
+
+Browser development
+- DOM manipulation
+- Events
+- HTML5 Canvas
+- Keyboard and mouse input
+- LocalStorage
+
+
+
+Asynchronous programming
+- Callbacks
+- Promises
+- Async/await
+- Fetch API
+- JSON
+- WebSockets
+
+
+
+Game programming
+- Game loops
+- Delta time
+- Rendering
+- Collision detection
+- Physics
+- Animation
+- Camera systems
+
+
+
+3D and multiplayer
+- Three.js and WebGL
+- 3D coordinates
+- Vectors and matrices
+- 3D physics
+- Node.js
+- Socket.IO
+- Server-authoritative multiplayer
+
+
+
+
+7. What I want you to understand
+You don't need to master every JavaScript feature before creating a game.
+
+We can start making small games while learning the remaining concepts.
+
+For example:
+Project	What you'll learn
+Number guessing game	Conditions and input
+Snake game	Arrays, loops and Canvas
+Space shooter	Events, collision and animation
+Platformer	Physics, gravity and game loops
+Multiplayer arena	WebSockets and asynchronous JS
+3D multiplayer world	Three.js and networking
+
+
+
+
+
+suggestion for game development journey
+
+
+My suggested roadmap for you
+1. Master Canvas drawing.
+2. Build Pong.
+3. Build Snake.
+4. Build a 2D platformer.
+5. Learn game loops, delta time, physics and collision detection.
+6. Refactor your reusable code into engine systems.
+7. Build a small game using your engine.
+8. Explore WebGL or WebGPU and 3D rendering when you're ready.
